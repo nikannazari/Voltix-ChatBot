@@ -9,7 +9,7 @@ from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parent
 
-RUN_SCRIPT = PROJECT_ROOT / "scripts" / "run.sh"
+RUN_SCRIPT = PROJECT_ROOT / "shell_scirpts" / "run.sh"
 
 VENV_DIR = PROJECT_ROOT / ".venv"
 
